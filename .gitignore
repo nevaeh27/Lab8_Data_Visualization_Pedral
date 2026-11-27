@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+spotify_dataset/
+*.csv
+*.gif
